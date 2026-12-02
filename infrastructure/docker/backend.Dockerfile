@@ -2,7 +2,7 @@
 # TravelOps AI - Backend Dockerfile (Multi-stage production build)
 # ==============================================================================
 
-FROM python:3.11-slim AS builder
+FROM python:3.15-slim AS builder
 
 WORKDIR /build
 
@@ -22,7 +22,7 @@ ARG ENABLE_PIPER=false
 RUN if [ "$ENABLE_PIPER" = "true" ]; then pip install --no-cache-dir piper-tts; fi
 
 # Final runtime image
-FROM python:3.11-slim AS runner
+FROM python:3.15-slim AS runner
 
 # --- OCI image metadata (populated by CI via --build-arg) ---
 ARG VCS_REF=local
