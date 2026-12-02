@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-10-26T10:32:08.540400Z",
+  "documents": {
+    "airports.csv_AIRPORT_DATA": {
+      "document_id": "doc-csv-airports-e832c26ae50c",
+      "source": "airports.csv",
+      "document_type": "AIRPORT_DATA",
+      "hash": "e832c26ae50cd0bc03682983f584a8e2919314c2e5e3179480900d28444ade4e",
+      "version": "1.0",
+      "updated_at": "2026-10-26T10:32:08.529441+00:00",
+      "records_count": 8,
+      "processed_file": "data/processed/doc-csv-airports-e832c26ae50c.json"
+    },
+    "airlines.json_AIRLINE_DATA": {
+      "document_id": "doc-json-airlines-c69cc777f581",
+      "source": "airlines.json",
+      "document_type": "AIRLINE_DATA",
+      "hash": "c69cc777f58112f4ca030379c54be1d41dd48a1e7c52baba0634b67cba34d025",
+      "version": "1.0",
+      "updated_at": "2026-10-26T10:32:08.531267+00:00",
+      "records_count": 5,
+      "processed_file": "data/processed/doc-json-airlines-c69cc777f581.json"
+    },
+    "flight_routes.csv_FLIGHT_ROUTE": {
+      "document_id": "doc-csv-flight_routes-d00cb4aedef0",
+      "source": "flight_routes.csv",
+      "document_type": "FLIGHT_ROUTE",
+      "hash": "d00cb4aedef024e725e41c646d198d8046788dd4e85b274b76c6e0ca273957fc",
+      "version": "1.0",
+      "updated_at": "2026-10-26T10:32:08.532439+00:00",
+      "records_count": 8,
+      "processed_file": "data/processed/doc-csv-flight_routes-d00cb4aedef0.json"
+    },
+    "hotels.json_HOTEL_DATA": {
+      "document_id": "doc-json-hotels-05f8114aaddb",
+      "source": "hotels.json",
+      "document_type": "HOTEL_DATA",
+      "hash": "05f8114aaddba7c3623b24cd8616afd4cc6ac2cc83c646403dab9ff6f214965a",
+      "version": "1.0",
+      "updated_at": "2026-10-26T10:32:08.533595+00:00",
+      "records_count": 3,
+      "processed_file": "data/processed/doc-json-hotels-05f8114aaddb.json"
+    },
+    "emirates_cancellation_policy.html_TRAVEL_POLICY": {
+      "document_id": "doc-html-emirates_cancellation_policy-d0f0d4d70ea2",
+      "source": "emirates_cancellation_policy.html",
+      "document_type": "TRAVEL_POLICY",
+      "hash": "d0f0d4d70ea229d4392d0957be67f3cb88452aeeeaf515193fb28aa10c5af8c0",
+      "version": "1.0",
+      "updated_at": "2026-10-26T10:32:08.535922+00:00",
+      "records_count": 1,
+      "processed_file": "data/processed/doc-html-emirates_cancellation_policy-d0f0d4d70ea2.json"
+    },
+    "air_india_fare_rules.json_FARE_RULE": {
+      "document_id": "doc-json-air_india_fare_rules-9aa586b3c066",
+      "source": "air_india_fare_rules.json",
+      "document_type": "FARE_RULE",
+      "hash": "9aa586b3c0660024bc59be7f34c38a78bb32c1a9deebc2b3949e92c2feffdcbf",
+      "version": "1.0",
+      "updated_at": "2026-10-26T10:32:08.536850+00:00",
+      "records_count": 1,
+      "processed_file": "data/processed/doc-json-air_india_fare_rules-9aa586b3c066.json"
+    },
+    "iata_ndc_shopping_guide.html_NDC_DOCUMENTATION": {
+      "document_id": "doc-html-iata_ndc_shopping_guide-ef68cb670353",
+      "source": "iata_ndc_shopping_guide.html",
+      "document_type": "NDC_DOCUMENTATION",
+      "hash": "ef68cb67035304e43d11a8f66d5ed58cceb8b0a6bfaa15b23e96a604924965d8",
+      "version": "1.0",
+      "updated_at": "2026-10-26T10:32:08.539031+00:00",
+      "records_count": 1,
+      "processed_file": "data/processed/doc-html-iata_ndc_shopping_guide-ef68cb670353.json"
+    },
+    "amadeus_flight_offers_api.json_SUPPLIER_API_DOC": {
+      "document_id": "doc-json-amadeus_flight_offers_api-e2064e4453a6",
+      "source": "amadeus_flight_offers_api.json",
+      "document_type": "SUPPLIER_API_DOC",
+      "hash": "e2064e4453a68e9a117a3179fe6e70d3dd35b87371ae39bc3625d239fa7096c8",
+      "version": "1.0",
+      "updated_at": "2026-10-26T10:32:08.540057+00:00",
+      "records_count": 1,
+      "processed_file": "data/processed/doc-json-amadeus_flight_offers_api-e2064e4453a6.json"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "document_id": "doc-html-emirates_cancellation_policy-d0f0d4d70ea2",
+  "source": "emirates_cancellation_policy.html",
+  "source_url": "/home/claude/travelops/data/raw/emirates_cancellation_policy.html",
+  "version": "1.0",
+  "hash": "d0f0d4d70ea229d4392d0957be67f3cb88452aeeeaf515193fb28aa10c5af8c0",
+  "created_at": "2026-10-26T10:32:08.535919Z",
+  "updated_at": "2026-10-26T10:32:08.535922Z",
+  "document_type": "TRAVEL_POLICY",
+  "title": "Emirates Cancellation Policy",
+  "content": "Emirates Passenger Service & Cancellation Policy\nEmirates Airlines \u2014 Comprehensive Cancellation, Refund & Disruption Policy\nEffective Date: January 1, 2024 | Version 3.2 | Document Reference: EK-POL-2024-C1\n1. General Cancellation Rules\nAll tickets issued by Emirates are subject to the fare conditions of the specific fare family purchased at the time of reservation.\n1.1 Fare Family Cancellation Matrix\nSpecial Fares: Strictly non-refundable in the event of passenger cancellation. Fuel surcharges (YQ/YR) and government taxes may be refunded upon request.\nSaver Fares: Cancellations made more than 24 hours prior to scheduled departure incur a fixed fee of \u20b95,000 (or equivalent local currency). Within 24 hours of departure, tickets are non-refundable.\nFlex Fares: Cancellations prior to departure incur a nominal administrative penalty of \u20b92,000. Balance refunded to original form of payment.\nFlex Plus Fares: Fully refundable with zero cancellation penalty prior to departure.\n2. Flight Disruptions & Carrier Cancellations\nIn the event that Emirates cancels a scheduled flight, changes the schedule by more than 3 hours, or fails to stop at the passenger's destination:\nThe passenger is entitled to free rebooking on the next available Emirates flight without fare difference.\nAlternatively, the passenger may request a 100% full refund with all fees waived.\nHotel accommodation and meal vouchers are provided if the disruption necessitates an involuntary overnight layover.\n3. 24-Hour Cooling Off Period\nBookings made directly via the Emirates website or verified NDC channels may be cancelled without penalty within 24 hours of booking, provided departure is scheduled at least 7 days from the booking date.",
+  "metadata": {
+    "format": "html",
+    "headings": [
+      "Emirates Airlines \u2014 Comprehensive Cancellation, Refund & Disruption Policy",
+      "1. General Cancellation Rules",
+      "1.1 Fare Family Cancellation Matrix",
+      "2. Flight Disruptions & Carrier Cancellations",
+      "3. 24-Hour Cooling Off Period"
+    ],
+    "char_length": 1715
+  },
+  "raw_data": {
+    "headings": [
+      "Emirates Airlines \u2014 Comprehensive Cancellation, Refund & Disruption Policy",
+      "1. General Cancellation Rules",
+      "1.1 Fare Family Cancellation Matrix",
+      "2. Flight Disruptions & Carrier Cancellations",
+      "3. 24-Hour Cooling Off Period"
+    ]
+  }
+}

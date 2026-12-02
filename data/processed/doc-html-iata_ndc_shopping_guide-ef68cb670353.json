@@ -1,0 +1,30 @@
+{
+  "document_id": "doc-html-iata_ndc_shopping_guide-ef68cb670353",
+  "source": "iata_ndc_shopping_guide.html",
+  "source_url": "/home/claude/travelops/data/raw/iata_ndc_shopping_guide.html",
+  "version": "1.0",
+  "hash": "ef68cb67035304e43d11a8f66d5ed58cceb8b0a6bfaa15b23e96a604924965d8",
+  "created_at": "2026-10-26T10:32:08.539028Z",
+  "updated_at": "2026-10-26T10:32:08.539031Z",
+  "document_type": "NDC_DOCUMENTATION",
+  "title": "IATA NDC Shopping Architecture",
+  "content": "IATA NDC Shopping Architecture & AirShopping Protocol Guide\nIATA New Distribution Capability (NDC) \u2014 AirShopping Architecture Guide\nStandard Version: 21.3 | Category: Supplier & API Architecture\n1. Overview of NDC AirShopping\nThe IATA NDC standard transforms airline retailing from static schedule filings (ATPCO/GDS) to dynamic, direct offer creation controlled by the carrier's Order Management System (OMS).\n2. The Shopping Workflow\nAirShoppingRQ: The travel seller or aggregator sends an AirShopping request specifying travel criteria:\nOrigin and destination airport codes (IATA 3-letter).\nTravel dates and preferred cabin classes.\nPassenger types (Adult, Child, Infant) and loyalty credentials.\nCarrier Processing: The airline pricing engine computes real-time personalized offers, bundles (baggage, Wi-Fi, lounge), and dynamic ancillary pricing.\nAirShoppingRS: The carrier returns an AirShopping response containing:\nOfferID: Unique temporary identifier with time-to-live expiration (typically 15-30 minutes).\nFlightDetails: Segment timings, equipment, operating and marketing carrier codes.\nPrice: Grand total, tax breakdowns, and currency.\nBaggage & Ancillaries: Included service allowances and optional add-ons.\nOfferPrice: (Optional) Re-confirms price before order creation.\nOrderCreate: Commits the booking, creates an Airline PNR and generates an Order ID with e-ticket issuance.\n3. Coexistence with Traditional GDS EDIFACT\nUnlike traditional EDIFACT messaging where GDS calculates the fare based on filed tariffs, NDC guarantees that the airline owns and constructs the offer directly.",
+  "metadata": {
+    "format": "html",
+    "headings": [
+      "IATA New Distribution Capability (NDC) \u2014 AirShopping Architecture Guide",
+      "1. Overview of NDC AirShopping",
+      "2. The Shopping Workflow",
+      "3. Coexistence with Traditional GDS EDIFACT"
+    ],
+    "char_length": 1598
+  },
+  "raw_data": {
+    "headings": [
+      "IATA New Distribution Capability (NDC) \u2014 AirShopping Architecture Guide",
+      "1. Overview of NDC AirShopping",
+      "2. The Shopping Workflow",
+      "3. Coexistence with Traditional GDS EDIFACT"
+    ]
+  }
+}
