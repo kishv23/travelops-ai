@@ -1,0 +1,127 @@
+{
+  "model": "TravelOps-LM",
+  "version": "2026.10.26-sm.2",
+  "evaluated_at": "2026-10-26T10:31:21.208146+00:00",
+  "examples": 400,
+  "overall_exact_match": 0.9625,
+  "entity_precision": 0.9632,
+  "entity_recall": 0.9632,
+  "entity_f1": 0.9632,
+  "latency_ms": {
+    "p50": 59.9,
+    "p95": 96.7,
+    "mean": 64.8
+  },
+  "per_task": {
+    "tool_call": {
+      "n": 100,
+      "exact_match": 0.91,
+      "json_valid_rate": 1.0,
+      "field_accuracy": 1.0
+    },
+    "understand": {
+      "n": 100,
+      "exact_match": 0.94,
+      "json_valid_rate": 1.0,
+      "field_accuracy": 1.0
+    },
+    "triage": {
+      "n": 100,
+      "exact_match": 1.0,
+      "json_valid_rate": 1.0,
+      "field_accuracy": 1.0
+    },
+    "policy": {
+      "n": 100,
+      "exact_match": 1.0,
+      "json_valid_rate": 1.0,
+      "field_accuracy": 1.0
+    }
+  },
+  "samples": [
+    {
+      "task": "tool_call",
+      "prompt": "Load bk-trv-1875",
+      "prediction": "{\"tool\":\"get_booking\",\"args\":{\"booking_reference\":\"BK-TRV-1875\"}}",
+      "target": "{\"tool\":\"get_booking\",\"args\":{\"booking_reference\":\"BK-TRV-1875\"}}",
+      "confidence": 0.999
+    },
+    {
+      "task": "tool_call",
+      "prompt": "use the flight tool: new delhi to dubai on 12 november",
+      "prediction": "{\"tool\":\"search_flights\",\"args\":{\"origin\":\"DEL\",\"destination\":\"DXB\",\"date\":\"11-12\"}}",
+      "target": "{\"tool\":\"search_flights\",\"args\":{\"origin\":\"DEL\",\"destination\":\"DXB\",\"date\":\"11-12\"}}",
+      "confidence": 1.0
+    },
+    {
+      "task": "tool_call",
+      "prompt": "Notify the traveler on bk-ops-5757 about the delay",
+      "prediction": "{\"tool\":\"notify_traveler\",\"args\":{\"booking_reference\":\"BK-OPS-5757\",\"channel\":\"email\"}}",
+      "target": "{\"tool\":\"notify_traveler\",\"args\":{\"booking_reference\":\"BK-OPS-5757\",\"channel\":\"email\"}}",
+      "confidence": 0.999
+    },
+    {
+      "task": "understand",
+      "prompt": "show me air india flights bombay to hkg tomorrow",
+      "prediction": "{\"intent\":\"flight_search\",\"workflow\":\"SEARCH\",\"entities\":{\"origin\":\"BOM\",\"destination\":\"HKG\",\"date\":\"+1d\",\"airline\":\"AI\"}}",
+      "target": "{\"intent\":\"flight_search\",\"workflow\":\"SEARCH\",\"entities\":{\"origin\":\"BOM\",\"destination\":\"HKG\",\"date\":\"+1d\",\"airline\":\"AI\"}}",
+      "confidence": 1.0
+    },
+    {
+      "task": "understand",
+      "prompt": "I NEED A HOTEL NEAR NEW DELHI AIRPORT ON 12 NOVEMBER",
+      "prediction": "{\"intent\":\"hotel_search\",\"workflow\":\"HOTEL\",\"entities\":{\"destination\":\"DEL\",\"date\":\"11-12\"}}",
+      "target": "{\"intent\":\"hotel_search\",\"workflow\":\"HOTEL\",\"entities\":{\"destination\":\"DEL\",\"date\":\"11-12\"}}",
+      "confidence": 1.0
+    },
+    {
+      "task": "understand",
+      "prompt": "FLIGHTS FRANKFURT -> KUALA LUMPUR ON 2026-11-20",
+      "prediction": "{\"intent\":\"flight_search\",\"workflow\":\"SEARCH\",\"entities\":{\"origin\":\"FRA\",\"destination\":\"KUL\",\"date\":\"2026-11-20\"}}",
+      "target": "{\"intent\":\"flight_search\",\"workflow\":\"SEARCH\",\"entities\":{\"origin\":\"FRA\",\"destination\":\"KUL\",\"date\":\"2026-11-20\"}}",
+      "confidence": 1.0
+    },
+    {
+      "task": "triage",
+      "prompt": "event=GATE_CHANGE flight=SQ318 route=HKG-LHR delay_minutes=0 affected_passengers=151 hours_to_departure=2 missed_connections=1",
+      "prediction": "{\"severity\":\"LOW\",\"action\":\"MONITOR\",\"priority\":\"P3\",\"needs_human_approval\":false}",
+      "target": "{\"severity\":\"LOW\",\"action\":\"MONITOR\",\"priority\":\"P3\",\"needs_human_approval\":false}",
+      "confidence": 1.0
+    },
+    {
+      "task": "triage",
+      "prompt": "event=DELAY flight=QR218 route=HKG-CDG delay_minutes=260 affected_passengers=76 hours_to_departure=1 missed_connections=0",
+      "prediction": "{\"severity\":\"CRITICAL\",\"action\":\"REBOOK\",\"priority\":\"P0\",\"needs_human_approval\":true}",
+      "target": "{\"severity\":\"CRITICAL\",\"action\":\"REBOOK\",\"priority\":\"P0\",\"needs_human_approval\":true}",
+      "confidence": 1.0
+    },
+    {
+      "task": "triage",
+      "prompt": "event=CANCELLATION flight=AI862 route=BOM-DXB delay_minutes=0 affected_passengers=189 hours_to_departure=16 missed_connections=7",
+      "prediction": "{\"severity\":\"CRITICAL\",\"action\":\"REBOOK\",\"priority\":\"P1\",\"needs_human_approval\":true}",
+      "target": "{\"severity\":\"CRITICAL\",\"action\":\"REBOOK\",\"priority\":\"P1\",\"needs_human_approval\":true}",
+      "confidence": 1.0
+    },
+    {
+      "task": "policy",
+      "prompt": "FACTS:\n[1] IndiGo cancellation fee: GBP 2500 if cancelled more than 24h before departure\n[2] IndiGo cancellation within 24h of departure: non-refundable except ",
+      "prediction": "IndiGo charges GBP 2500 for cancellations made more than 24 hours before departure [1]. Within 24 hours the fare is non-refundable and only taxes are returned [2].",
+      "target": "IndiGo charges GBP 2500 for cancellations made more than 24 hours before departure [1]. Within 24 hours the fare is non-refundable and only taxes are returned [2].",
+      "confidence": 1.0
+    },
+    {
+      "task": "policy",
+      "prompt": "FACTS:\n[1] Emirates date change fee: AED 6000 plus fare difference\n[2] Emirates changes permitted up to 48h before departure\n[3] Lufthansa cancellation fee: AED",
+      "prediction": "Emirates charges a date change fee of AED 6000 plus any fare difference [1]. Changes are permitted up to 48 hours before departure [2].",
+      "target": "Emirates charges a date change fee of AED 6000 plus any fare difference [1]. Changes are permitted up to 48 hours before departure [2].",
+      "confidence": 1.0
+    },
+    {
+      "task": "policy",
+      "prompt": "FACTS:\n[1] Emirates standard seat selection: AED 4500\n[2] Emirates extra legroom seats: AED 9000\n[3] Etihad cancellation fee: AED 5000\nQUESTION: seat selection ",
+      "prediction": "Emirates charges AED 4500 for standard seat selection [1] and AED 9000 for extra legroom seats [2].",
+      "target": "Emirates charges AED 4500 for standard seat selection [1] and AED 9000 for extra legroom seats [2].",
+      "confidence": 1.0
+    }
+  ]
+}
