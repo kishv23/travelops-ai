@@ -1,0 +1,13 @@
+# Only the frontend SPA is deployed to Vercel; keep everything else out of the build context.
+backend/
+ingestion/
+ml/
+data/
+infrastructure/
+docs/
+scripts/
+*.bat
+*.zip
+*.tar.gz
+.env
+LOGIN.txt
