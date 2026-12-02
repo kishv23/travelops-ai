@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+!.env.example
+*.pem
+*.key
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Databases & Persistence (Local Docker / Dev volumes)
+data/processed/*.parquet
+data/processed/*.bin
+data/raw/*.pdf
+data/raw/*.zip
+*.sqlite3
+*.db
+
+# Neo4j & Qdrant local files
+neo4j-data/
+qdrant-storage/
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# v2
+ml/models/travelops_lm_v*/
+ml/models/candidates/
+dump.rdb
+*.tar.gz
+
+# ------------------------------------------------------------------
+# Secrets & local credentials (hardened — never commit these)
+# ------------------------------------------------------------------
+LOGIN.txt
+*.secret
+secrets/
+*.p12
+*.pfx
+.env.*
+!.env.example
+.vercel
+.cloudflared/
+cloudflared-*.log
+
+# Local tunnel / public-link helpers may embed hostnames
+public_url.txt
+
+# Build & tooling caches
+.turbo/
+*.log
+coverage.xml
+.coverage.*
+dist-ssr/
+
+# Throwaway model candidates (keep only promoted artifacts)
+**/candidates/

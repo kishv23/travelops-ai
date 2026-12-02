@@ -1,0 +1,26 @@
+# Normalize line endings across platforms for reproducible builds & clean diffs
+* text=auto eol=lf
+
+# Windows helper scripts must keep CRLF
+*.bat text eol=crlf
+
+# Shell scripts always LF (so they run inside Linux containers)
+*.sh text eol=lf
+
+# Treat these as binary (no EOL/diff munging)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.onnx binary
+*.parquet binary
+*.bin binary
+*.pdf binary
+*.zip binary
+*.tar.gz binary
+
+# Collapse generated/vendored files in GitHub diffs & language stats
+frontend/package-lock.json linguist-generated=true
+docs/** linguist-documentation=true
+*.ipynb linguist-documentation=true
