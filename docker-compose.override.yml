@@ -1,0 +1,43 @@
+# ==============================================================================
+# Development overrides — automatically merged by `docker compose up`.
+# Exposes datastore ports for local debugging and enables backend hot-reload.
+# For production, ignore this file:  docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+# ==============================================================================
+services:
+  postgres:
+    ports: ["5432:5432"]
+
+  redis:
+    ports: ["6379:6379"]
+
+  qdrant:
+    ports: ["6333:6333", "6334:6334"]
+
+  neo4j:
+    ports: ["7474:7474", "7687:7687"]
+
+  backend:
+    build:
+      args:
+        ENABLE_PIPER: "false"
+    environment:
+      APP_ENV: development
+      DEBUG: "true"
+      LOG_LEVEL: DEBUG
+    # Live-reload the API against the mounted source tree during development.
+    volumes:
+      - ./backend:/app/backend
+      - ./scripts:/app/scripts
+    command: >
+      uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+        --reload-dir /app/backend
+
+  frontend:
+    # Vite dev server with HMR instead of the nginx production image.
+    image: node:20-alpine
+    working_dir: /app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0 --port 80"
+    volumes:
+      - ./frontend:/app
+    environment:
+      VITE_BACKEND_URL: http://localhost:8000
