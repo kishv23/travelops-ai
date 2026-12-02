@@ -1,0 +1,12 @@
+# Default owner for everything in the repo.
+# Replace @OWNER with your GitHub username or team before pushing.
+*                           @OWNER
+
+# Domain-specific ownership
+/backend/app/agents/        @OWNER
+/backend/app/api/           @OWNER
+/ml/                        @OWNER
+/ingestion/                 @OWNER
+/frontend/                  @OWNER
+/infrastructure/            @OWNER
+/.github/                   @OWNER
