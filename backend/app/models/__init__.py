@@ -1,0 +1,65 @@
+"""Models package exports."""
+
+from app.models.base import Base, TimestampMixin, utc_now
+from app.models.entities import (
+    AgentMessage,
+    AgentSession,
+    Airline,
+    Airport,
+    Booking,
+    Fare,
+    Flight,
+    FlightSegment,
+    Hotel,
+    HotelBooking,
+    Passenger,
+    Payment,
+    Policy,
+    Room,
+    Supplier,
+    TravelDocument,
+    Traveler,
+    TravelerMemoryProfile,
+    Trip,
+    User,
+)
+
+__all__ = [
+    "Base",
+    "TimestampMixin",
+    "utc_now",
+    "User",
+    "Traveler",
+    "TravelDocument",
+    "Airport",
+    "Airline",
+    "Flight",
+    "FlightSegment",
+    "Fare",
+    "Hotel",
+    "Room",
+    "Supplier",
+    "Policy",
+    "Trip",
+    "Booking",
+    "Passenger",
+    "HotelBooking",
+    "Payment",
+    "AgentSession",
+    "AgentMessage",
+    "TravelerMemoryProfile",
+]
+
+# v2: tenancy, disruptions, forge, registry
+from app.tenancy.models import (  # noqa: E402
+    ApiKey,
+    AuditEvent,
+    DisruptionEvent,
+    ForgeRun,
+    ModelRegistryEntry,
+    Notification,
+    OrgMember,
+    Organization,
+    RebookingProposal,
+    UsageEvent,
+)
